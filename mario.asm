@@ -1,4 +1,3 @@
-;
 ; ==========================================================================
 ; MARIO.ASM  -  Super Mario Engine (EL2003 COAL Semester Project)
 ; 16-bit x86, NASM, DOS .COM program, VGA Mode 13h
